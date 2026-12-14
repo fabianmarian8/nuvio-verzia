@@ -1,2 +1,2 @@
-verzia=1.1.42
-aktualizovane=2026-12-08
+verzia=1.1.43
+aktualizovane=2026-12-14
