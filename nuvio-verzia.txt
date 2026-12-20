@@ -1,2 +1,2 @@
-verzia=1.1.43
+verzia=1.1.44
 aktualizovane=2026-12-14
